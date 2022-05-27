@@ -2,6 +2,6 @@ Welcome to the FluentMermaid wiki!
 
 * [Flowchart](https://github.com/wowbios/FluentMermaid/wiki/Flowchart)
 
-* [Sequence diagram]()
+* [Sequence diagram](https://github.com/wowbios/FluentMermaid/wiki/Sequence-diagram)
 
-* [Class diagram]()
+* [Class diagram](https://github.com/wowbios/FluentMermaid/wiki/Class-diagram)
