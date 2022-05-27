@@ -87,3 +87,8 @@ To set node style with css use `Set` method of `chart.Styling` property
 ```c#
 chart.Styling.Set(cat, "fill: #bff");
 ```
+
+## Generating markdown
+```c#
+string markdownSyntax = chart.Render();
+```
