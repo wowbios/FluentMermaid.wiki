@@ -1,7 +1,6 @@
 Welcome to the FluentMermaid wiki!
 
-# Flowchart
+[Flowchart](https://github.com/wowbios/FluentMermaid/wiki/Flowchart)
 
-# Sequence diagram
-
-# Class diagram
+Sequence diagram
+Class diagram
