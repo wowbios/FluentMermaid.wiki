@@ -5,3 +5,5 @@ Welcome to the FluentMermaid wiki!
 * [Sequence diagram](https://github.com/wowbios/FluentMermaid/wiki/Sequence-diagram)
 
 * [Class diagram](https://github.com/wowbios/FluentMermaid/wiki/Class-diagram)
+
+* [Pie chart](https://github.com/wowbios/FluentMermaid/wiki/Pie-chart)
